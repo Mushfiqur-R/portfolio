@@ -1,0 +1,101 @@
+{
+  "name": "Mushfiqur Rahman Fahim",
+  "title": "Full-Stack Software Engineer",
+  "bio": "I craft premium, high-performance web applications using modern technologies like Next.js, React, Node.js, and Tailwind CSS. Specializing in building scalable architectures and intuitive user experiences with clean code.",
+  "profileImage": "/uploads/profile.png",
+  "resumeUrl": "/uploads/resume.pdf",
+  "socialLinks": {
+    "github": "https://github.com",
+    "linkedin": "https://linkedin.com",
+    "email": "mushfiqur.rahman@example.com",
+    "twitter": "https://twitter.com"
+  },
+  "skills": [
+    {
+      "id": "s1",
+      "name": "React / Next.js",
+      "category": "frontend",
+      "level": 95
+    },
+    {
+      "id": "s2",
+      "name": "TypeScript",
+      "category": "frontend",
+      "level": 90
+    },
+    {
+      "id": "s3",
+      "name": "Tailwind CSS",
+      "category": "frontend",
+      "level": 95
+    },
+    {
+      "id": "s4",
+      "name": "Node.js / Express",
+      "category": "backend",
+      "level": 85
+    },
+    {
+      "id": "s5",
+      "name": "PostgreSQL & Prisma",
+      "category": "backend",
+      "level": 80
+    },
+    {
+      "id": "s6",
+      "name": "Docker",
+      "category": "tools",
+      "level": 75
+    },
+    {
+      "id": "s7",
+      "name": "Git / GitHub Actions",
+      "category": "tools",
+      "level": 90
+    }
+  ],
+  "projects": [
+    {
+      "id": "p1",
+      "title": "Modern Analytics Dashboard",
+      "description": "A high-performance SaaS dashboard featuring real-time data visualization, custom report configurations, and team workspaces.",
+      "image": "/uploads/project1.png",
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "Recharts"
+      ],
+      "githubLink": "https://github.com",
+      "demoLink": "https://example.com"
+    },
+    {
+      "id": "p2",
+      "title": "Headless E-Commerce Engine",
+      "description": "Fast and optimized shopping cart, product catalog, search filters, and checkout integration with full responsive layout.",
+      "image": "/uploads/project2.png",
+      "tags": [
+        "React",
+        "Tailwind CSS",
+        "Stripe"
+      ],
+      "githubLink": "https://github.com",
+      "demoLink": "https://example.com"
+    }
+  ],
+  "experiences": [
+    {
+      "id": "e1",
+      "role": "Senior Software Engineer",
+      "company": "Tech Innovators Ltd.",
+      "duration": "2024 - Present",
+      "description": "Leading the core product engineering, improving web vitals, implementing Server Actions, and accelerating feature delivery speed by 30%."
+    },
+    {
+      "id": "e2",
+      "role": "Full-Stack Developer",
+      "company": "Digital Solutions Hub",
+      "duration": "2021 - 2024",
+      "description": "Developed dynamic enterprise web applications. Automated deployment pipelines and managed cloud infrastructure."
+    }
+  ]
+}
